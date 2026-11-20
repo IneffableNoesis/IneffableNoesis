@@ -3,8 +3,6 @@
 <sub>Directory Last Updated 09/17 - Carrd Updated 09/17</sub>
   <br />
 <br />
-꩜ The GoFundMe has concluded :3 thank you guys for your help ꩜
-<br />
 
 <p align="center">☘︎
 
