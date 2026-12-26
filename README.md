@@ -10,15 +10,14 @@
 <h3>Hello there, My name is IneffableNoesis. All pages best viewed on PC</h3>
 </div>
 <div align="center">
-<h4> My skin got stolen. If my Git is absent it's not me 🤔</h4>
 
 ꩜
 
 <div align="center">
-<h4> - The important things are in my CARRD. If *you're* without at least a simple page (and v<ins>isible ag</ins>e), I'm less likely to engage past light conversation. Bios prepare me and help me ensure we have similar motives.</h4>
+<h4> - My CARRD is most important. If *you're* without at least a simple page (and v<ins>isible ag</ins>e) I'm less likely to engage past light conversation. Bios prepare me and help me ensure we have similar motives :3</h4>
 
 <div align="center">
-<h4> - I prefer surrounding myself with those who value understanding others and am looking for meaningful friendships. Despite my daily interactions, I don't have anyone strikingly close to me. Don't be afraid to come up to me, I assure you I'm a very good friend and want it too. Just let me know 👌 </h4>
+<h4> - I prefer surrounding myself with those who value understanding others and am looking for meaningful, close friendships. Don't be afraid to come up to me, I assure you I'm a very good friend and want it too. Just let me know 👌 </h4>
 </div>
 
 <div align="center">
@@ -26,7 +25,7 @@
 </div>
 
 <div align="center">
-- "Cuddle freely" includes when I'm with friends!! They wouldn't ever mind. I typically always interact, but *they* may not since my statuses do not reflect their own. Either way, they aren't scary - I don't take nicely to those who are mean to strangers, especially if you're respectful first. 
+- "Cuddle freely" includes when I'm with friends. They wouldn't ever mind. I typically always interact, but *they* may not since my statuses do not reflect their own. Either way, they aren't scary - I don't take nicely to those who are mean to strangers, especially if you're respectful first
 </div>
 
 <br />
