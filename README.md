@@ -1,6 +1,3 @@
-   <p align="center">
-<img src=https://i.imgur.com/OROhRgp.jpeg style="width:50%; height:auto;">
-
    <p align="center">     
   <sub>Directory Last Updated 09/17 - Carrd Updated 09/17</sub> <br />
 <br />
@@ -44,6 +41,9 @@
 <br />
 <p align="center"> <a href="https://visitorbadge.io/status?path=IneffableNoesis"><img src="https://api.visitorbadge.io/api/visitors?path=IneffableNoesis&label=Hoes%20mad&labelColor=%23d9e3f0&countColor=%23263759&style=flat" /></a>
 <br />
+
+   <p align="center">
+<img src=https://i.imgur.com/OROhRgp.jpeg style="width:50%; height:auto;">
   
 ![thisisablinkie](https://blinkie.world/blinkies/gray%20blinkies/this%20is%20a%20blinkie.gif) ![justsayhitome](https://adriansblinkiecollection.neocities.org/b20.gif)
 <br />
