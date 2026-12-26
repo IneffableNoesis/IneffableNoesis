@@ -1,5 +1,5 @@
    <p align="center">     
-  <sub>Directory Last Updated 09/17 - Carrd Updated 09/17</sub> <br />
+  <sub>Directory Last Updated 12/26 - Carrd Updated 09/17</sub> <br />
 <br />
 
   <p align="center">
@@ -8,7 +8,7 @@
 <p align="center">☘︎ <br />
 
 <div align="center">
-<h3>Hello there, My name is IneffableNoesis. All pages best viewed on PC</h3>
+<h3>Hello there. My name is IneffableNoesis. All pages best viewed on PC</h3>
 </div>
 <div align="center">
 
