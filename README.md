@@ -1,10 +1,14 @@
-<p align="center">
-  <img src=https://i.imgur.com/OROhRgp.jpeg style="width:50%; height:auto;"> <br />
-<sub>Directory Last Updated 09/17 - Carrd Updated 09/17</sub>
-  <br />
+   <p align="center">
+<img src=https://i.imgur.com/OROhRgp.jpeg style="width:50%; height:auto;">
+
+   <p align="center">     
+  <sub>Directory Last Updated 09/17 - Carrd Updated 09/17</sub> <br />
 <br />
 
-<p align="center">☘︎
+  <p align="center">
+  <img src=https://i.imgur.com/zgKKA40.png style="width:70%; height:auto;"> <br />
+  <br />
+<p align="center">☘︎ <br />
 
 <div align="center">
 <h3>Hello there, My name is IneffableNoesis. All pages best viewed on PC</h3>
