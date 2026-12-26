@@ -1,5 +1,5 @@
    <p align="center">     
-  <sub>Directory Last Updated 12/26 - Carrd Updated 09/17</sub> <br />
+  <sub>Directory Last Updated 12/26 - Carrd Updated 12/26 </sub> <br />
 <br />
 
   <p align="center">
